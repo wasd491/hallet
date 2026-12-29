@@ -1,0 +1,6 @@
+Resimler ve kasiyer sesleri yapay zekâyla üretildi; kasiyerler gerçek kişi değildir.
+
+Resimler: Z-Image Turbo (Apache License 2.0), Qwen Image Edit 2511 (Apache License 2.0), BiRefNet (MIT). Elle seçildi ve düzeltildi.
+Sesler: Kokoro-82M (Apache License 2.0).
+
+Modellerin kendisi bu uygulamada yoktur, yalnız ürettikleri dosyalar vardır.

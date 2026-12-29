@@ -1,0 +1,944 @@
+[
+ {
+  "gun": 1,
+  "ad": "İçecek al",
+  "yarin": "Yarın fiyatı soracaksın.",
+  "adimlar": [
+   {
+    "tur": "durum",
+    "metin": "Kafedesin. Kendine bir içecek alacaksın. Önce içeceklerin adını duy.",
+    "id": "1-01"
+   },
+   {
+    "tur": "dokun",
+    "kisi": "isabella",
+    "en": "Coffee.",
+    "tr": "Kahve.",
+    "secenek": [
+     "coffee",
+     "tea"
+    ],
+    "dogru": "coffee",
+    "gorev": "Duyduğuna dokun.",
+    "id": "1-02"
+   },
+   {
+    "tur": "dokun",
+    "kisi": "isabella",
+    "en": "Tea.",
+    "tr": "Çay.",
+    "secenek": [
+     "coffee",
+     "tea"
+    ],
+    "dogru": "tea",
+    "gorev": "Duyduğuna dokun.",
+    "id": "1-03"
+   },
+   {
+    "tur": "dokun",
+    "kisi": "lewis",
+    "en": "Coffee.",
+    "tr": "Kahve.",
+    "secenek": [
+     "tea",
+     "coffee"
+    ],
+    "dogru": "coffee",
+    "gorev": "Duyduğuna dokun.",
+    "id": "1-04"
+   },
+   {
+    "tur": "dokun",
+    "kisi": "isabella",
+    "en": "Water.",
+    "tr": "Su.",
+    "secenek": [
+     "tea",
+     "water",
+     "coffee"
+    ],
+    "dogru": "water",
+    "gorev": "Duyduğuna dokun.",
+    "id": "1-05"
+   },
+   {
+    "tur": "dokun",
+    "kisi": "lewis",
+    "en": "Tea.",
+    "tr": "Çay.",
+    "secenek": [
+     "water",
+     "coffee",
+     "tea"
+    ],
+    "dogru": "tea",
+    "gorev": "Duyduğuna dokun.",
+    "id": "1-06"
+   },
+   {
+    "tur": "dokun",
+    "kisi": "lewis",
+    "en": "Water.",
+    "tr": "Su.",
+    "secenek": [
+     "water",
+     "tea",
+     "coffee"
+    ],
+    "dogru": "water",
+    "gorev": "Duyduğuna dokun.",
+    "id": "1-07"
+   },
+   {
+    "tur": "dokun",
+    "kisi": "isabella",
+    "en": "Hello! Tea or coffee?",
+    "tr": "Merhaba! Çay mı, kahve mi?",
+    "secenek": [
+     "tea",
+     "coffee"
+    ],
+    "dogru": "coffee",
+    "gorev": "Kasiyer soruyor. Sen kahve istiyorsun, kahveye dokun.",
+    "fis": {
+     "ad": "Kahve"
+    },
+    "olcme": false,
+    "id": "1-08",
+    "istek": "coffee"
+   },
+   {
+    "tur": "soyle",
+    "ornek": "Coffee, please.",
+    "tr": "Kahve, lütfen.",
+    "anahtar": [
+     [
+      "coffee"
+     ]
+    ],
+    "ornekli": true,
+    "gorev": "Dinle ve söyle.",
+    "not": "\"Please\" isteği kibar yapar.",
+    "id": "1-09"
+   },
+   {
+    "tur": "soyle",
+    "ornek": "Coffee, please.",
+    "tr": "Kahve, lütfen.",
+    "anahtar": [
+     [
+      "coffee"
+     ]
+    ],
+    "ornekli": false,
+    "gorev": "Şimdi örneksiz söyle.",
+    "id": "1-10"
+   },
+   {
+    "tur": "soyle",
+    "ornek": "Tea, please.",
+    "tr": "Çay, lütfen.",
+    "anahtar": [
+     [
+      "tea"
+     ]
+    ],
+    "ornekli": true,
+    "gorev": "Dinle ve söyle.",
+    "id": "1-11"
+   },
+   {
+    "tur": "soyle",
+    "ornek": "Water, please.",
+    "tr": "Su, lütfen.",
+    "anahtar": [
+     [
+      "water"
+     ]
+    ],
+    "ornekli": true,
+    "gorev": "Dinle ve söyle.",
+    "id": "1-12"
+   },
+   {
+    "tur": "soyle",
+    "ornek": "Sorry?",
+    "tr": "Efendim?",
+    "anahtar": [
+     [
+      "sorry"
+     ]
+    ],
+    "ornekli": true,
+    "gorev": "Dinle ve söyle.",
+    "not": "Anlamadığında bunu söyle. Karşındaki yeniden söyler. Anlamamak hata değil.",
+    "id": "1-13"
+   },
+   {
+    "tur": "konus",
+    "kisi": "lewis",
+    "en": "Tea, coffee or water?",
+    "tr": "Çay mı, kahve mi, su mu?",
+    "gorev": "Kasiyer hızlı konuşacak. Ona \"Sorry?\" de.",
+    "anahtar": [
+     [
+      "sorry"
+     ],
+     [
+      "again"
+     ]
+    ],
+    "ornek": "Sorry?",
+    "ornek_tr": "Efendim?",
+    "basi": "Sor…",
+    "hiz": "hizli",
+    "id": "1-14"
+   },
+   {
+    "tur": "konus",
+    "kisi": "lewis",
+    "en": "Tea, coffee or water?",
+    "tr": "Çay mı, kahve mi, su mu?",
+    "gorev": "Daha yavaş söyledi. Su iste.",
+    "anahtar": [
+     [
+      "water"
+     ]
+    ],
+    "ornek": "Water, please.",
+    "ornek_tr": "Su, lütfen.",
+    "basi": "Water, …",
+    "fis": {
+     "ad": "Su"
+    },
+    "hiz": "yavas",
+    "id": "1-15",
+    "istek": "water"
+   },
+   {
+    "tur": "soyle",
+    "ornek": "Thank you.",
+    "tr": "Teşekkürler.",
+    "anahtar": [
+     [
+      "thank you"
+     ]
+    ],
+    "ornekli": true,
+    "gorev": "Dinle ve söyle.",
+    "id": "1-16"
+   },
+   {
+    "tur": "konus",
+    "kisi": "bella",
+    "en": "Good morning! Tea or coffee?",
+    "tr": "Günaydın! Çay mı, kahve mi?",
+    "gorev": "Başka bir kasiyer. Bu kez çay iste.",
+    "anahtar": [
+     [
+      "tea"
+     ]
+    ],
+    "ornek": "Tea, please.",
+    "ornek_tr": "Çay, lütfen.",
+    "basi": "Tea, …",
+    "fis": {
+     "ad": "Çay"
+    },
+    "id": "1-17",
+    "istek": "tea"
+   },
+   {
+    "tur": "konus",
+    "kisi": "bella",
+    "en": "Here you are.",
+    "tr": "Buyurun.",
+    "gorev": "İçeceğin geldi. Teşekkür et.",
+    "anahtar": [
+     [
+      "thank you"
+     ]
+    ],
+    "ornek": "Thank you.",
+    "ornek_tr": "Teşekkürler.",
+    "basi": "Thank …",
+    "id": "1-18",
+    "tezgah": "tea"
+   }
+  ]
+ },
+ {
+  "gun": 2,
+  "ad": "Fiyatı sor",
+  "yarin": "Yarın yanlış gelen siparişi düzelteceksin.",
+  "adimlar": [
+   {
+    "tur": "durum",
+    "metin": "Önce dünkü işi yeni bir kasiyerle yap. Sonra fiyat sormayı öğreneceksin.",
+    "id": "2-01"
+   },
+   {
+    "tur": "konus",
+    "kisi": "heart",
+    "en": "Hi! Coffee, tea or water?",
+    "tr": "Selam! Kahve mi, çay mı, su mu?",
+    "gorev": "Çay iste.",
+    "anahtar": [
+     [
+      "tea"
+     ]
+    ],
+    "ornek": "Tea, please.",
+    "ornek_tr": "Çay, lütfen.",
+    "basi": "Tea, …",
+    "fis": {
+     "ad": "Çay"
+    },
+    "eski": true,
+    "id": "2-02",
+    "istek": "tea"
+   },
+   {
+    "tur": "durum",
+    "metin": "Şimdi fiyatlar. \"Pound\", sterlin (£) demek. Dokun, nasıl söylendiğini dinle.",
+    "id": "2-03",
+    "kart": [
+     [
+      "£2",
+      "two",
+      "lewis|Two pounds.|normal"
+     ],
+     [
+      "£3",
+      "three",
+      "isabella|Three pounds.|normal"
+     ],
+     [
+      "£4",
+      "four",
+      "lewis|Four pounds.|normal"
+     ],
+     [
+      "£5",
+      "five",
+      "isabella|Five pounds.|normal"
+     ],
+     [
+      "£10",
+      "ten",
+      "isabella|Ten pounds.|normal"
+     ]
+    ]
+   },
+   {
+    "tur": "dokun",
+    "kisi": "isabella",
+    "en": "Three pounds.",
+    "tr": "Üç sterlin.",
+    "secenek": [
+     "£3",
+     "£5"
+    ],
+    "dogru": "£3",
+    "gorev": "Duyduğuna dokun.",
+    "id": "2-04"
+   },
+   {
+    "tur": "dokun",
+    "kisi": "isabella",
+    "en": "Five pounds.",
+    "tr": "Beş sterlin.",
+    "secenek": [
+     "£5",
+     "£3",
+     "£2"
+    ],
+    "dogru": "£5",
+    "gorev": "Duyduğuna dokun.",
+    "id": "2-05"
+   },
+   {
+    "tur": "dokun",
+    "kisi": "lewis",
+    "en": "Two pounds.",
+    "tr": "İki sterlin.",
+    "secenek": [
+     "£5",
+     "£3",
+     "£2"
+    ],
+    "dogru": "£2",
+    "gorev": "Duyduğuna dokun.",
+    "id": "2-06"
+   },
+   {
+    "tur": "dokun",
+    "kisi": "lewis",
+    "en": "Four pounds.",
+    "tr": "Dört sterlin.",
+    "secenek": [
+     "£4",
+     "£5",
+     "£3"
+    ],
+    "dogru": "£4",
+    "gorev": "Duyduğuna dokun.",
+    "id": "2-07"
+   },
+   {
+    "tur": "dokun",
+    "kisi": "isabella",
+    "en": "Ten pounds.",
+    "tr": "On sterlin.",
+    "secenek": [
+     "£2",
+     "£4",
+     "£10"
+    ],
+    "dogru": "£10",
+    "gorev": "Duyduğuna dokun.",
+    "id": "2-08"
+   },
+   {
+    "tur": "dokun",
+    "kisi": "lewis",
+    "en": "Three pounds.",
+    "tr": "Üç sterlin.",
+    "secenek": [
+     "£10",
+     "£3",
+     "£4"
+    ],
+    "dogru": "£3",
+    "gorev": "Duyduğuna dokun.",
+    "id": "2-09"
+   },
+   {
+    "tur": "soyle",
+    "ornek": "How much is it?",
+    "tr": "Ne kadar?",
+    "anahtar": [
+     [
+      "how much"
+     ]
+    ],
+    "ornekli": true,
+    "gorev": "Dinle ve söyle.",
+    "id": "2-10"
+   },
+   {
+    "tur": "soyle",
+    "ornek": "How much is it?",
+    "tr": "Ne kadar?",
+    "anahtar": [
+     [
+      "how much"
+     ]
+    ],
+    "ornekli": false,
+    "gorev": "Şimdi örneksiz söyle.",
+    "id": "2-11"
+   },
+   {
+    "tur": "dokun",
+    "kisi": "isabella",
+    "en": "It's four pounds.",
+    "tr": "4 sterlin.",
+    "secenek": [
+     "£5",
+     "£4",
+     "£3"
+    ],
+    "dogru": "£4",
+    "gorev": "Kasiyer fiyatı söylüyor. Kaç sterlin?",
+    "fis": {
+     "fiyat": "£4"
+    },
+    "id": "2-12",
+    "tezgah": "tea"
+   },
+   {
+    "tur": "konus",
+    "kisi": "isabella",
+    "en": "Hello! Tea or coffee?",
+    "tr": "Merhaba! Çay mı, kahve mi?",
+    "gorev": "Şimdi hepsini birlikte yap. Kasiyer iki içecek sayacak, birini iste.",
+    "anahtar": [
+     [
+      "tea"
+     ],
+     [
+      "coffee"
+     ]
+    ],
+    "ornek": "Tea, please.",
+    "ornek_tr": "Çay, lütfen.",
+    "basi": "Tea, … ya da Coffee, …",
+    "fis": {
+     "ad": "*"
+    },
+    "id": "2-13"
+   },
+   {
+    "tur": "konus",
+    "kisi": "isabella",
+    "en": "Here you are.",
+    "tr": "Buyurun.",
+    "gorev": "İçeceğin geldi. Fiyatını sor.",
+    "anahtar": [
+     [
+      "how much"
+     ]
+    ],
+    "ornek": "How much is it?",
+    "ornek_tr": "Ne kadar?",
+    "basi": "How much …",
+    "id": "2-14",
+    "tezgah": "*2-13"
+   },
+   {
+    "tur": "dokun",
+    "kisi": "isabella",
+    "en": "It's three pounds.",
+    "tr": "3 sterlin.",
+    "secenek": [
+     "£2",
+     "£5",
+     "£3"
+    ],
+    "dogru": "£3",
+    "gorev": "Kasiyer fiyatı söylüyor. Kaç sterlin?",
+    "fis": {
+     "fiyat": "£3"
+    },
+    "id": "2-15",
+    "tezgah": "*2-13"
+   },
+   {
+    "tur": "konus",
+    "kisi": "isabella",
+    "en": "Thank you!",
+    "tr": "Teşekkürler!",
+    "gorev": "Ödedin. Sen de teşekkür et.",
+    "anahtar": [
+     [
+      "thank you"
+     ]
+    ],
+    "ornek": "Thank you.",
+    "ornek_tr": "Teşekkürler.",
+    "basi": "Thank …",
+    "id": "2-16",
+    "tezgah": "*2-13"
+   },
+   {
+    "tur": "konus",
+    "kisi": "lewis",
+    "en": "Good afternoon! Tea, coffee or water?",
+    "tr": "İyi günler! Çay mı, kahve mi, su mu?",
+    "gorev": "Başka bir kasiyer. Su iste.",
+    "anahtar": [
+     [
+      "water"
+     ]
+    ],
+    "ornek": "Water, please.",
+    "ornek_tr": "Su, lütfen.",
+    "basi": "Water, …",
+    "fis": {
+     "ad": "Su"
+    },
+    "id": "2-17",
+    "istek": "water"
+   },
+   {
+    "tur": "konus",
+    "kisi": "lewis",
+    "en": "Here you are.",
+    "tr": "Buyurun.",
+    "gorev": "İçeceğin geldi. Fiyatını sor.",
+    "anahtar": [
+     [
+      "how much"
+     ]
+    ],
+    "ornek": "How much is it?",
+    "ornek_tr": "Ne kadar?",
+    "basi": "How much …",
+    "id": "2-18",
+    "tezgah": "water"
+   },
+   {
+    "tur": "dokun",
+    "kisi": "lewis",
+    "en": "It's two pounds.",
+    "tr": "2 sterlin.",
+    "secenek": [
+     "£2",
+     "£10",
+     "£3"
+    ],
+    "dogru": "£2",
+    "gorev": "Kasiyer fiyatı söylüyor. Kaç sterlin?",
+    "fis": {
+     "fiyat": "£2"
+    },
+    "id": "2-19",
+    "tezgah": "water"
+   },
+   {
+    "tur": "konus",
+    "kisi": "lewis",
+    "en": "Thank you!",
+    "tr": "Teşekkürler!",
+    "gorev": "Ödedin. Sen de teşekkür et.",
+    "anahtar": [
+     [
+      "thank you"
+     ]
+    ],
+    "ornek": "Thank you.",
+    "ornek_tr": "Teşekkürler.",
+    "basi": "Thank …",
+    "id": "2-20",
+    "tezgah": "water"
+   }
+  ]
+ },
+ {
+  "gun": 3,
+  "ad": "Yanlış geleni düzelt",
+  "yarin": "Üç günü bitirdin.",
+  "adimlar": [
+   {
+    "tur": "durum",
+    "metin": "Bugün başka bir kafedesin, fiyatlar farklı. Önce ilk iki günün işini yap.",
+    "id": "3-01"
+   },
+   {
+    "tur": "konus",
+    "kisi": "bella",
+    "en": "Good morning! Water, tea or coffee?",
+    "tr": "Günaydın! Su mu, çay mı, kahve mi?",
+    "gorev": "Kahve iste.",
+    "anahtar": [
+     [
+      "coffee"
+     ]
+    ],
+    "ornek": "Coffee, please.",
+    "ornek_tr": "Kahve, lütfen.",
+    "basi": "Coffee, …",
+    "fis": {
+     "ad": "Kahve"
+    },
+    "eski": true,
+    "id": "3-02",
+    "istek": "coffee"
+   },
+   {
+    "tur": "konus",
+    "kisi": "bella",
+    "en": "Here you are.",
+    "tr": "Buyurun.",
+    "gorev": "İçeceğin geldi. Fiyatını sor.",
+    "anahtar": [
+     [
+      "how much"
+     ]
+    ],
+    "ornek": "How much is it?",
+    "ornek_tr": "Ne kadar?",
+    "basi": "How much …",
+    "eski": true,
+    "id": "3-03",
+    "tezgah": "coffee"
+   },
+   {
+    "tur": "dokun",
+    "kisi": "bella",
+    "en": "It's five pounds.",
+    "tr": "5 sterlin.",
+    "secenek": [
+     "£5",
+     "£4",
+     "£3"
+    ],
+    "dogru": "£5",
+    "gorev": "Kasiyer fiyatı söylüyor. Kaç sterlin?",
+    "fis": {
+     "fiyat": "£5"
+    },
+    "id": "3-04",
+    "tezgah": "coffee"
+   },
+   {
+    "tur": "durum",
+    "metin": "Bazen yanlış içecek gelir. Kasiyerin ne verdiğini dinle, siparişinle karşılaştır.",
+    "id": "3-05"
+   },
+   {
+    "tur": "dokun",
+    "kisi": "lewis",
+    "en": "Here's your tea.",
+    "tr": "Buyurun, çayınız.",
+    "secenek": [
+     "dogru",
+     "yanlis"
+    ],
+    "dogru": "yanlis",
+    "gorev": "Sen kahve istedin. Gelen doğru mu?",
+    "id": "3-06",
+    "istek": "coffee",
+    "tezgah": "tea",
+    "kapali": true
+   },
+   {
+    "tur": "dokun",
+    "kisi": "isabella",
+    "en": "Here's your coffee.",
+    "tr": "Buyurun, kahveniz.",
+    "secenek": [
+     "dogru",
+     "yanlis"
+    ],
+    "dogru": "dogru",
+    "gorev": "Sen kahve istedin. Gelen doğru mu?",
+    "id": "3-07",
+    "istek": "coffee",
+    "tezgah": "coffee",
+    "kapali": true
+   },
+   {
+    "tur": "dokun",
+    "kisi": "lewis",
+    "en": "Here's your tea.",
+    "tr": "Buyurun, çayınız.",
+    "secenek": [
+     "dogru",
+     "yanlis"
+    ],
+    "dogru": "dogru",
+    "gorev": "Sen çay istedin. Gelen doğru mu?",
+    "id": "3-08",
+    "istek": "tea",
+    "tezgah": "tea",
+    "kapali": true
+   },
+   {
+    "tur": "dokun",
+    "kisi": "isabella",
+    "en": "Here's your water.",
+    "tr": "Buyurun, suyunuz.",
+    "secenek": [
+     "dogru",
+     "yanlis"
+    ],
+    "dogru": "yanlis",
+    "gorev": "Sen çay istedin. Gelen doğru mu?",
+    "id": "3-09",
+    "istek": "tea",
+    "tezgah": "water",
+    "kapali": true
+   },
+   {
+    "tur": "soyle",
+    "ornek": "Sorry, I ordered coffee.",
+    "tr": "Pardon, ben kahve istemiştim.",
+    "anahtar": [
+     [
+      "coffee"
+     ]
+    ],
+    "ornekli": true,
+    "gorev": "Dinle ve söyle.",
+    "not": "\"I ordered\", \"ben istemiştim\" demek.",
+    "id": "3-10"
+   },
+   {
+    "tur": "soyle",
+    "ornek": "Sorry, I ordered tea.",
+    "tr": "Pardon, ben çay istemiştim.",
+    "anahtar": [
+     [
+      "tea"
+     ]
+    ],
+    "ornekli": true,
+    "gorev": "Dinle ve söyle.",
+    "id": "3-11"
+   },
+   {
+    "tur": "konus",
+    "kisi": "heart",
+    "en": "Hi! Tea or coffee?",
+    "tr": "Selam! Çay mı, kahve mi?",
+    "gorev": "Kahve iste.",
+    "anahtar": [
+     [
+      "coffee"
+     ]
+    ],
+    "ornek": "Coffee, please.",
+    "ornek_tr": "Kahve, lütfen.",
+    "basi": "Coffee, …",
+    "fis": {
+     "ad": "Kahve"
+    },
+    "id": "3-12",
+    "istek": "coffee"
+   },
+   {
+    "tur": "konus",
+    "kisi": "heart",
+    "en": "Here's your tea.",
+    "tr": "Buyurun, çayınız.",
+    "gorev": "Sen kahve istedin. Doğru geldiyse teşekkür et, yanlışsa düzelt.",
+    "anahtar": [
+     [
+      "coffee"
+     ]
+    ],
+    "ornek": "Sorry, I ordered coffee.",
+    "ornek_tr": "Pardon, ben kahve istemiştim.",
+    "basi": "Sorry, I ordered …",
+    "yoksay": [
+     "tea"
+    ],
+    "tuzak": {
+     "thank you": "Teşekkür ettin, ama gelen kahve değil. Bir daha dinle."
+    },
+    "fis": {
+     "not": "Yanlış geldi, düzelttin"
+    },
+    "id": "3-13",
+    "istek": "coffee",
+    "tezgah": "tea",
+    "kapali": true
+   },
+   {
+    "tur": "konus",
+    "kisi": "heart",
+    "en": "Oh, sorry! Here's your coffee.",
+    "tr": "Ah, pardon! Buyurun, kahveniz.",
+    "gorev": "Sen kahve istedin. Doğru geldiyse teşekkür et, yanlışsa düzelt.",
+    "anahtar": [
+     [
+      "thank you"
+     ]
+    ],
+    "ornek": "Thank you.",
+    "ornek_tr": "Teşekkürler.",
+    "basi": "Thank …",
+    "tuzak": {
+     "coffee": "Bu kez doğru geldi: kahve. Teşekkür et."
+    },
+    "id": "3-14",
+    "istek": "coffee",
+    "tezgah": "coffee",
+    "kapali": true
+   },
+   {
+    "tur": "konus",
+    "kisi": "lewis",
+    "en": "Good afternoon! Tea, coffee or water?",
+    "tr": "İyi günler! Çay mı, kahve mi, su mu?",
+    "gorev": "Son iş. Çay iste.",
+    "anahtar": [
+     [
+      "tea"
+     ]
+    ],
+    "ornek": "Tea, please.",
+    "ornek_tr": "Çay, lütfen.",
+    "basi": "Tea, …",
+    "fis": {
+     "ad": "Çay"
+    },
+    "id": "3-15",
+    "istek": "tea"
+   },
+   {
+    "tur": "konus",
+    "kisi": "lewis",
+    "en": "Here's your water.",
+    "tr": "Buyurun, suyunuz.",
+    "gorev": "Sen çay istedin. Doğru geldiyse teşekkür et, yanlışsa düzelt.",
+    "anahtar": [
+     [
+      "tea"
+     ]
+    ],
+    "ornek": "Sorry, I ordered tea.",
+    "ornek_tr": "Pardon, ben çay istemiştim.",
+    "basi": "Sorry, I ordered …",
+    "yoksay": [
+     "water"
+    ],
+    "tuzak": {
+     "thank you": "Teşekkür ettin, ama gelen çay değil. Bir daha dinle."
+    },
+    "fis": {
+     "not": "Yanlış geldi, düzelttin"
+    },
+    "id": "3-16",
+    "istek": "tea",
+    "tezgah": "water",
+    "kapali": true
+   },
+   {
+    "tur": "konus",
+    "kisi": "lewis",
+    "en": "Oh, sorry! Here's your tea.",
+    "tr": "Ah, pardon! Buyurun, çayınız.",
+    "gorev": "Çayın geldi. Fiyatını sor.",
+    "anahtar": [
+     [
+      "how much"
+     ]
+    ],
+    "ornek": "How much is it?",
+    "ornek_tr": "Ne kadar?",
+    "basi": "How much …",
+    "id": "3-17",
+    "tezgah": "tea"
+   },
+   {
+    "tur": "dokun",
+    "kisi": "lewis",
+    "en": "It's four pounds.",
+    "tr": "4 sterlin.",
+    "secenek": [
+     "£5",
+     "£2",
+     "£4"
+    ],
+    "dogru": "£4",
+    "gorev": "Kasiyer fiyatı söylüyor. Kaç sterlin?",
+    "fis": {
+     "fiyat": "£4"
+    },
+    "id": "3-18",
+    "tezgah": "tea"
+   },
+   {
+    "tur": "konus",
+    "kisi": "lewis",
+    "en": "Thank you!",
+    "tr": "Teşekkürler!",
+    "gorev": "Ödedin. Sen de teşekkür et.",
+    "anahtar": [
+     [
+      "thank you"
+     ]
+    ],
+    "ornek": "Thank you.",
+    "ornek_tr": "Teşekkürler.",
+    "basi": "Thank …",
+    "id": "3-19",
+    "tezgah": "tea"
+   }
+  ]
+ }
+]

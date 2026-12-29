@@ -1,0 +1,66 @@
+/* Telefon düzeni. stil.css'ten sonra yüklenir. İş ekranı tek sayfaya sığar; düğmeler başparmağın ulaştığı altta. */
+html { -webkit-text-size-adjust: 100%; }
+body { min-height: 100dvh; -webkit-tap-highlight-color: transparent; overscroll-behavior-y: none; }
+button, label { touch-action: manipulation; } /* çift dokunma sayfayı büyütmesin */
+button, .resim, .balon button, #istek { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+main { max-width: 560px; padding: max(10px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); }
+
+/* Giriş */
+#gunler, .sonDuzen { grid-template-columns: minmax(0, 1fr); }
+#gunler { padding: 7px 14px 0; gap: 20px; }
+#gunler .fis { padding-top: 26px; }
+#kur { background: #fff; border-radius: 16px; padding: 16px 18px; margin-top: 16px; }
+#kur h2 { font-size: 21px; margin-bottom: 8px; } #kur ol { margin: 0; padding-left: 22px; } #kur li { margin: 4px 0; } #kur svg { width: 22px; height: 22px; vertical-align: -5px; color: var(--kobalt); }
+#indirme { display: block; width: 100%; margin: 10px 0 4px; } #indirme[hidden] { display: none; }
+#alt-bilgi .sade { padding-left: 0; }
+.fis small, #alt-bilgi { font-size: 16px; }
+
+/* İş ekranı */
+#tezgah { display: block; }
+#is { display: flex; flex-direction: column; min-height: calc(100dvh - max(10px, env(safe-area-inset-top)) - max(16px, env(safe-area-inset-bottom))); }
+.ust { margin-bottom: 8px; gap: 10px; } .ust .sade { min-width: 44px; } #kacinci { font-size: 16px; white-space: nowrap; }
+#sahne, #sahne.genis { overflow: visible; background: none; flex: 0 0 auto; }
+#sahneResim { height: clamp(120px, 25dvh, 230px); border-radius: 18px; aspect-ratio: auto; }
+.balon { position: relative; left: 0; top: 0; max-width: none; margin-top: 10px; padding: 14px 16px; }
+.balon::before, .balon.senin::before { left: 92px; top: -21px; bottom: auto; border: 11px solid transparent; border-bottom-color: #fff; }
+.balon.senin::before { display: none; }
+.gorevSatir { margin: 14px 0 12px; min-height: 0; gap: 12px; } #istek { width: 60px; height: 60px; } #istek :is(svg, img) { width: 44px; height: 44px; }
+h1 { font-size: 30px; } h2 { font-size: 22px; } .ingilizce { font-size: 26px; }
+#alt { margin-top: auto; }
+#secenekler { grid-template-columns: repeat(auto-fit, minmax(92px, 1fr)); gap: 10px; margin-bottom: 8px; }
+#secenekler button { min-height: 112px; padding: 6px; } #secenekler .resim img { width: 84px; height: 84px; }
+#secenekler button.metin { min-height: 60px; font-size: 20px; } #secenekler:has(.metin) { grid-template-columns: minmax(0, 1fr); }
+#secenekler:has(.metin .simge) { grid-template-columns: 1fr 1fr; }
+#mesaj { margin: 0 0 10px; min-height: 30px; font-size: 18px; line-height: 1.35; }
+#mik { min-height: 84px; font-size: 23px; }
+.sira { min-height: 56px; margin-top: 8px; } .sira .ana { flex: 1; padding: 8px 20px; }
+#fisKutu, #teshis { border: 0; padding: 0; background: none; width: min(340px, 88vw); } #fisKutu::backdrop, #teshis::backdrop { background: rgba(20, 35, 79, .55); }
+#fisKutu .fis { max-height: 70dvh; overflow: auto; } #fisKapat, #teshisKapat { width: 100%; min-height: 52px; margin-top: 12px; }
+
+/* Alçak ekran (iPhone SE ve tarayıcı çubuğu açıkken) */
+@media (max-height: 700px) {
+  #sahneResim { height: clamp(100px, 20dvh, 140px); } .balon { padding: 10px 14px; } #turkce { margin-bottom: 8px; font-size: 16px; line-height: 1.35; }
+  .gorevSatir { margin: 10px 0 8px; } h2 { font-size: 20px; } #istek { width: 50px; height: 50px; } #istek :is(svg, img) { width: 36px; height: 36px; }
+  #mik { min-height: 72px; } #secenekler button { min-height: 92px; } #secenekler .resim img { width: 70px; height: 70px; }
+}
+/* Yatay tutulursa sahne solda, iş sağda */
+@media (orientation: landscape) and (max-height: 500px) {
+  main { max-width: 900px; } #is { display: grid; grid-template-columns: 1fr 1fr; column-gap: 18px; align-content: start; } .ust { grid-column: 1 / -1; } #sahne { grid-row: 2 / 4; } #sahneResim { height: 34dvh; } #alt { margin-top: 0; }
+}
+/* Fiyat kartları tek sırada */
+#secenekler:has(.sayi) { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+#secenekler button.sayi { min-height: 84px; font-size: 24px; border-radius: 14px; padding: 4px 0; } #secenekler .sayi small { font-size: 16px; }
+@media (max-height: 620px) {
+  main { padding-top: max(4px, env(safe-area-inset-top)); padding-bottom: max(8px, env(safe-area-inset-bottom)); }
+  #is { min-height: calc(100dvh - max(4px, env(safe-area-inset-top)) - max(8px, env(safe-area-inset-bottom))); }
+  .ust { margin-bottom: 2px; } #sahneResim { height: 96px; } .ingilizce { font-size: 23px; } .balon #dinlet { min-height: 44px; }
+  #mesaj { font-size: 17px; margin-bottom: 6px; } #duzey { margin-top: 6px; } .sira { margin-top: 4px; min-height: 48px; } .sira .ana { min-height: 48px; }
+}
+
+#teshis .kutu { background: #fff; border-radius: 16px; padding: 18px; } #teshisYazi { font: 16px/1.5 "Segoe UI", system-ui, sans-serif; white-space: pre-wrap; margin: 10px 0 0; -webkit-user-select: text; user-select: text; }
+#dinleyiciDurum { margin: 14px 0 6px; } #dinleyiciDurum:empty { margin: 0; } #yeniSurum { width: 100%; margin-top: 12px; }
+/* Kilitli gün kısa durur */
+#gunler .kapali { display: grid; grid-template-columns: 104px minmax(0, 1fr); column-gap: 14px; align-content: start; padding: 24px 18px 26px; }
+.kapali .gunResim { grid-row: 1 / 3; height: 52px; margin: 0; gap: 3px; } .kapali .gunResim :is(svg, img) { width: 44px; height: 44px; } .kapali .gunResim .simge { width: 16px; } .kapali .etiket { font-size: 18px; padding: 8px 10px 8px 18px; }
+.kapali h3 { font-size: 20px; margin: 0; } #gunler .kapali p { margin: 2px 0 0; }
+#dinleyiciYeniden { width: 100%; } #hepsiniAc { margin-top: 10px; padding-left: 0; } .sira #hayir { min-height: 56px; flex: 1; }

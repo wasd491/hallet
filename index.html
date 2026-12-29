@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hallet: Kafe</title>
+<meta name="description" content="Kafede kasiyeri dinle, siparişini İngilizce söyle.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#DCE8F5">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Hallet">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="simge/simge-192.png">
+<link rel="apple-touch-icon" href="simge/simge-180.png">
+<link rel="stylesheet" href="stil.css">
+<link rel="stylesheet" href="telefon.css">
+</head>
+<body>
+<main id="ana">
+  <section id="giris">
+    <div class="vitrin">
+      <div id="girisSahne" class="resim"></div>
+      <div class="tabela">
+        <h1>Kafede işini hallet</h1>
+        <p>Üç gün, günde yaklaşık 10 dakika. Kasiyeri dinle, siparişini söyle.</p>
+      </div>
+    </div>
+    <div id="kur" hidden></div>
+    <p id="girisMesaj" role="status">Kafe açılıyor…</p>
+    <div id="icerik">
+      <p id="dinleyiciDurum" class="soluk" role="status"></p>
+      <progress id="indirme" max="100" hidden aria-label="İndirme"></progress>
+      <button id="dinleyiciYeniden" hidden>Yeniden dene</button>
+      <div id="gunler"></div>
+    </div>
+    <div id="alt-bilgi">
+      <p class="soluk">Sesin bu telefonda kalır, internete gönderilmez.</p>
+      <button id="kayitPaylas" class="sade" hidden>Kayıtlarımı paylaş</button>
+      <button id="teshisAc" class="sade">Sorun mu var?</button>
+    </div>
+  </section>
+
+  <section id="tezgah" hidden>
+    <div id="is">
+      <div class="ust">
+        <button id="cik" class="sade">Ara ver</button>
+        <progress id="ilerleme" aria-label="Bugünün ilerlemesi"></progress>
+        <span id="kacinci" class="soluk"></span>
+        <button id="fisAc" class="sade" aria-haspopup="dialog">Fiş</button>
+      </div>
+      <div id="sahne">
+        <div id="sahneResim" class="resim"></div>
+        <div id="kasiyer" class="balon">
+          <p id="yazi" class="ingilizce" lang="en"></p>
+          <p id="turkce"></p>
+          <button id="dinlet"><span class="dalga" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span id="dinletYazi">Yeniden dinle</span></button>
+        </div>
+      </div>
+      <div class="gorevSatir">
+        <span id="istek" hidden></span>
+        <h2 id="gorev" tabindex="-1"></h2>
+      </div>
+      <div id="alt">
+        <div id="secenekler"></div>
+        <p id="mesaj" role="status"></p>
+        <div id="konusma">
+          <button id="mik" class="ana"><span id="mikSimge" aria-hidden="true"></span><span id="mikYazi">Dokun ve söyle</span></button>
+          <div id="duzey" aria-hidden="true"><div></div></div>
+        </div>
+        <div class="sira" id="dugmeler">
+          <button id="devam" class="ana">Devam</button>
+          <button id="evet" class="ana">Evet</button>
+          <button id="hayir">Hayır, yeniden</button>
+          <button id="yardim">Yardım</button>
+          <button id="itiraz" class="sade">Ben bunu demedim</button>
+          <button id="dokunarak" class="sade">Konuşmadan devam et</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="son" hidden>
+    <div class="vitrin">
+      <div id="sonSahne" class="resim"></div>
+      <div class="tabela">
+        <h1 id="sonBaslik" tabindex="-1">Bugünün işi bitti</h1>
+        <p id="sonOzet"></p>
+      </div>
+    </div>
+    <div class="sonDuzen">
+      <aside class="fis" aria-label="Bugünün fişi"><div id="sonFis"></div></aside>
+      <form id="sorular">
+        <fieldset id="zor"><legend>En çok ne zordu?</legend></fieldset>
+        <fieldset id="devamMi"><legend id="devamSoru"></legend></fieldset>
+        <p id="sonMesaj" role="status"></p>
+        <button id="bitirDugme" class="ana">Bitir</button>
+      </form>
+    </div>
+  </section>
+</main>
+<dialog id="teshis" aria-label="Telefonun durumu"><div class="kutu"><h2>Telefonun durumu</h2><pre id="teshisYazi"></pre><button id="hepsiniAc" class="sade"></button></div><button id="teshisKapat" class="ana">Kapat</button></dialog>
+<dialog id="fisKutu" aria-label="Kafe fişi"><div class="fis"><div id="fis"></div></div><button id="fisKapat" class="ana">Kapat</button></dialog>
+<script src="surum.js"></script>
+<script src="cizim.js"></script>
+<script src="karar.js"></script>
+<script src="depo.js"></script>
+<script src="ses.js"></script>
+<script src="dinleyici.js"></script>
+<script src="baglanti.js"></script>
+<script src="uygulama.js"></script>
+<script src="kurulum.js"></script>
+</body>
+</html>
